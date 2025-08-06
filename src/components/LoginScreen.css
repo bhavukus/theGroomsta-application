@@ -1,0 +1,268 @@
+.login-screen {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.login-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Header Section */
+.login-header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 40px;
+  padding-top: 20px;
+}
+
+.back-btn {
+  position: absolute;
+  left: 0;
+  top: 20px;
+  background: rgba(102, 126, 234, 0.1);
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: rgba(102, 126, 234, 0.2);
+  transform: translateX(-2px);
+}
+
+.back-arrow {
+  font-size: 20px;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.header-content {
+  padding-top: 20px;
+}
+
+.logo-small {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2);
+}
+
+.logo-text-small {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+.screen-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.screen-subtitle {
+  color: #718096;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Login Tabs */
+.login-tabs {
+  display: flex;
+  background: rgba(102, 126, 234, 0.08);
+  border-radius: 16px;
+  padding: 6px;
+  margin-bottom: 32px;
+  gap: 4px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 14px 12px;
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #718096;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.tab-btn.active {
+  background: white;
+  color: #667eea;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.15);
+}
+
+.tab-btn:not(.active):hover {
+  color: #4a5568;
+}
+
+.tab-icon {
+  font-size: 16px;
+}
+
+/* Login Form */
+.login-form {
+  flex: 1;
+  margin-bottom: 32px;
+}
+
+.input-group {
+  display: flex;
+  background: white;
+  border-radius: 16px;
+  border: 2px solid #e2e8f0;
+  overflow: hidden;
+  margin-bottom: 24px;
+  transition: all 0.3s ease;
+}
+
+.input-group:focus-within {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.country-code {
+  display: flex;
+  align-items: center;
+  padding: 16px 12px;
+  background: rgba(248, 249, 250, 0.8);
+  border-right: 1px solid #e2e8f0;
+  gap: 8px;
+  font-weight: 600;
+  color: #4a5568;
+  min-width: 80px;
+  justify-content: center;
+}
+
+.flag {
+  font-size: 18px;
+}
+
+.code {
+  font-size: 16px;
+}
+
+.login-input {
+  flex: 1;
+  padding: 16px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #2d3748;
+  background: transparent;
+}
+
+.login-input::placeholder {
+  color: #a0aec0;
+}
+
+.phone-input {
+  letter-spacing: 0.5px;
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+}
+
+.email-input {
+  padding-left: 20px;
+}
+
+/* Send OTP Button */
+.send-otp-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  border-radius: 16px;
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+}
+
+.send-otp-btn.loading {
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+.loading-spinner {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Footer */
+.login-footer {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.terms-text {
+  font-size: 12px;
+  color: #a0aec0;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Mobile Optimization */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 16px;
+  }
+  
+  .screen-title {
+    font-size: 24px;
+  }
+  
+  .tab-btn {
+    padding: 12px 8px;
+    font-size: 14px;
+  }
+  
+  .tab-icon {
+    font-size: 14px;
+  }
+  
+  .login-input {
+    padding: 14px;
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+  
+  .country-code {
+    padding: 14px 10px;
+    min-width: 70px;
+  }
+  
+  .send-otp-btn {
+    padding: 14px;
+    font-size: 16px;
+  }
+}
